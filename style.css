@@ -1,0 +1,102 @@
+body {
+    background-image: url('Picused.png');
+    padding: 25px;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color";
+    margin-left: 40px;
+    margin-right: 40px;
+
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+}
+
+.col1 {
+    color: white;
+}
+
+.col2 {
+    color: rgb(255, 255, 175);
+}
+
+.prof {
+    float: right;
+    width: 473px;
+    height: 448px;
+    border-radius: 50%;
+    border: 4px solid rgb(252, 228, 124);
+    box-shadow: 0px 0px 399px #f7e26b;
+    object-fit: cover;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    margin-right: 100px;
+}
+
+.p {
+    font-size: 1.125rem;
+    max-width: 36rem;
+}
+
+.col1 {
+    font-size: 300%;
+}
+
+.col2 {
+    font-size: 300%;
+}
+
+.grama {
+    font-size: 100%;
+
+}
+
+.number-block {
+    display: block;
+    padding: 10px;
+}
+
+.gold-bold-number {
+    color: gold;
+    font-size: 135%;
+    font-weight: bold;
+    display: inline;
+    margin-right: 19px;
+}
+
+.deg1 {
+    font-size: 15px;
+    border-radius: 60%;
+    width: 500px;
+    padding: 15px 30px;
+    border-radius: 25px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+
+.deg2 {
+    font-size: 15px;
+    border-radius: 60%;
+    width: 300px;
+    padding: 15px 30px;
+    border-radius: 25px;
+    background-color: #105094;
+    color: white;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+
+.button-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
